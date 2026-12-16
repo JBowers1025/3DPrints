@@ -13,6 +13,7 @@ A two-compartment, sink-draining caddy designed in **Autodesk Fusion 360** and s
 * **OrcaSlicer Optimization:** 4 wall loops for watertightness, adaptive variable layer heights (`0.08 mm` across sloped floors), and regional modifiers to align top-surface toolpaths with the direction of water flow.
 
 ## Design Views & Cross-Sections
-![Overall View](TrayView.png)
+![Overall View](BodyView.png)
+![Tray View](TrayView.png)
 ![Cross-Sectional Drainage Path](FrontSectionalView.png)
 ![Spout & Drip Kerf Detail](BottomView.png)
