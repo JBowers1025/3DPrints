@@ -14,6 +14,6 @@ A two-compartment, sink-draining caddy designed in **Autodesk Fusion 360** and s
 
 ## Design Views & Cross-Sections
 ![Overall View](BodyView.png)
-![Tray View](TrayView.png)
+![Hexagon Tray View](TrayView.png)
 ![Cross-Sectional Drainage Path](FrontSectionalView.png)
 ![Spout & Drip Kerf Detail](BottomView.png)
