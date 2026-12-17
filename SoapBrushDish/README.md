@@ -18,4 +18,4 @@ A two-compartment, sink-draining caddy designed in **Autodesk Fusion 360** and s
 ![Cross-Sectional Drainage Path](FrontSectionalView.png)
 ![Spout & Drip Kerf Detail](BottomView.png)
 ## Finished Product in Sunlu HS Marble
-![Finished Product](FinishedProduct.png)
+![Finished Product](FinishedProduct.jpg)
